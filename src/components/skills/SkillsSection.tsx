@@ -113,7 +113,7 @@ export const SkillsSection: React.FC = () => {
     <section
       id="skills"
       ref={sectionRef}
-      className="relative py-28 md:py-36 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-black/[0.06] dark:border-white/[0.08]"
+      className="relative py-20 sm:py-28 md:py-36 px-4 sm:px-6 lg:px-8 w-full max-w-7xl mx-auto border-t border-black/[0.06] dark:border-white/[0.08]"
     >
       <SectionHeading
         badge="Technical Arsenal"
@@ -124,7 +124,7 @@ export const SkillsSection: React.FC = () => {
       {/* Apple-Style Segmented Control & Live Search */}
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-10">
         {/* Apple Segmented Filter Bar */}
-        <div className="flex flex-wrap items-center gap-1 p-1 rounded-full bg-black/[0.04] dark:bg-white/[0.06] border border-black/[0.05] dark:border-white/[0.08] max-w-fit">
+        <div className="flex flex-wrap items-center gap-1 p-1.5 sm:p-1 rounded-2xl sm:rounded-full bg-black/[0.04] dark:bg-white/[0.06] border border-black/[0.05] dark:border-white/[0.08] w-full sm:w-fit">
           {skillsCategories.map((category) => (
             <button
               key={category}

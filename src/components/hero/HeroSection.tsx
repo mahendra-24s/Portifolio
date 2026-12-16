@@ -237,7 +237,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
           </p>
           <h1
             ref={headlineRef}
-            className="apple-headline-gradient text-5xl sm:text-7xl md:text-8xl lg:text-[96px] font-semibold font-display tracking-tight leading-[1.04]"
+            className="apple-headline-gradient text-[2.35rem] sm:text-6xl md:text-8xl lg:text-[96px] font-semibold font-display tracking-tight leading-[1.08] sm:leading-[1.04] break-words"
           >
             Hardware precision.
             <br className="hidden sm:inline" />
@@ -260,7 +260,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
         {/* Supporting Copy */}
         <p
           ref={descRef}
-          className="max-w-2xl text-base sm:text-lg md:text-xl text-[#86868b] font-normal leading-relaxed mb-8 px-4"
+          className="max-w-2xl text-sm sm:text-lg md:text-xl text-[#86868b] font-normal leading-relaxed mb-8 px-1 sm:px-4"
         >
           Specializing in Computer Vision, Machine Learning Data Operations, and Autonomous Software Architecture. Engineering clinical-grade classification models, low-latency financial systems, and full-stack digital products.
         </p>
@@ -291,14 +291,14 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
         {/* Apple-Style Glass Showcase Deck */}
         <div
           ref={showcaseRef}
-          className="w-full max-w-4xl rounded-[28px] bg-white dark:bg-[#161617] border border-black/[0.08] dark:border-white/[0.08] shadow-[0_10px_40px_-10px_rgba(0,0,0,0.06)] dark:shadow-[0_20px_50px_rgba(0,0,0,0.6)] p-6 sm:p-8 text-left transition-all duration-300"
+          className="w-full max-w-4xl rounded-[24px] sm:rounded-[28px] bg-white dark:bg-[#161617] border border-black/[0.08] dark:border-white/[0.08] shadow-[0_10px_40px_-10px_rgba(0,0,0,0.06)] dark:shadow-[0_20px_50px_rgba(0,0,0,0.6)] p-4 sm:p-8 text-left transition-all duration-300"
         >
           {/* Segmented Control / Apple Tabs */}
-          <div className="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-black/[0.06] dark:border-white/[0.08]">
-            <div className="flex items-center gap-1.5 p-1 rounded-full bg-black/[0.04] dark:bg-white/[0.06]">
+          <div className="flex flex-wrap items-center justify-between gap-3 sm:gap-4 pb-5 sm:pb-6 border-b border-black/[0.06] dark:border-white/[0.08]">
+            <div className="flex flex-wrap sm:inline-flex items-center justify-center sm:justify-start gap-1 p-1 rounded-2xl sm:rounded-full bg-black/[0.04] dark:bg-white/[0.06] w-full sm:w-auto">
               <button
                 onClick={() => setActiveTab('vision')}
-                className={`px-3.5 py-1.5 rounded-full text-xs font-medium tracking-tight transition-all duration-200 ${
+                className={`flex-1 sm:flex-initial px-3 sm:px-3.5 py-1.5 rounded-xl sm:rounded-full text-xs font-medium tracking-tight transition-all duration-200 whitespace-nowrap ${
                   activeTab === 'vision'
                     ? 'bg-white dark:bg-[#2c2c2e] text-[#1d1d1f] dark:text-white shadow-sm'
                     : 'text-[#86868b] hover:text-[#1d1d1f] dark:hover:text-white'
@@ -308,7 +308,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
               </button>
               <button
                 onClick={() => setActiveTab('algo')}
-                className={`px-3.5 py-1.5 rounded-full text-xs font-medium tracking-tight transition-all duration-200 ${
+                className={`flex-1 sm:flex-initial px-3 sm:px-3.5 py-1.5 rounded-xl sm:rounded-full text-xs font-medium tracking-tight transition-all duration-200 whitespace-nowrap ${
                   activeTab === 'algo'
                     ? 'bg-white dark:bg-[#2c2c2e] text-[#1d1d1f] dark:text-white shadow-sm'
                     : 'text-[#86868b] hover:text-[#1d1d1f] dark:hover:text-white'
@@ -318,7 +318,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
               </button>
               <button
                 onClick={() => setActiveTab('academics')}
-                className={`px-3.5 py-1.5 rounded-full text-xs font-medium tracking-tight transition-all duration-200 ${
+                className={`flex-1 sm:flex-initial px-3 sm:px-3.5 py-1.5 rounded-xl sm:rounded-full text-xs font-medium tracking-tight transition-all duration-200 whitespace-nowrap ${
                   activeTab === 'academics'
                     ? 'bg-white dark:bg-[#2c2c2e] text-[#1d1d1f] dark:text-white shadow-sm'
                     : 'text-[#86868b] hover:text-[#1d1d1f] dark:hover:text-white'

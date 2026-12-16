@@ -257,7 +257,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenResume }) 
     <section
       id="contact"
       ref={sectionRef}
-      className="relative py-28 md:py-36 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-black/[0.06] dark:border-white/[0.08]"
+      className="relative py-20 sm:py-28 md:py-36 px-4 sm:px-6 lg:px-8 w-full max-w-7xl mx-auto border-t border-black/[0.06] dark:border-white/[0.08]"
     >
       {/* Apple Keynote Headline */}
       <div className="text-center max-w-4xl mx-auto mb-16 sm:mb-20">
@@ -268,7 +268,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenResume }) 
 
         <h2
           ref={headlineRef}
-          className="apple-headline-gradient text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-semibold font-display tracking-tight leading-[1.04]"
+          className="apple-headline-gradient text-[2.25rem] sm:text-6xl md:text-7xl lg:text-8xl font-semibold font-display tracking-tight leading-[1.08] sm:leading-[1.04]"
         >
           Let's engineer the future.
         </h2>
@@ -280,11 +280,11 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenResume }) 
         {/* Quick Contact Pills */}
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
           {/* Email */}
-          <div className="flex items-center gap-2.5 px-4 py-2 rounded-full bg-white dark:bg-[#161617] border border-black/[0.06] dark:border-white/[0.08] shadow-[0_2px_8px_rgba(0,0,0,0.02)]">
-            <Mail className="w-4 h-4 text-[#0071e3] dark:text-[#2997ff]" />
+          <div className="flex items-center gap-2.5 px-4 py-2 rounded-full bg-white dark:bg-[#161617] border border-black/[0.06] dark:border-white/[0.08] shadow-[0_2px_8px_rgba(0,0,0,0.02)] max-w-full min-w-0">
+            <Mail className="w-4 h-4 shrink-0 text-[#0071e3] dark:text-[#2997ff]" />
             <a
               href={`mailto:${emailAddress}`}
-              className="text-xs sm:text-sm font-mono text-[#1d1d1f] dark:text-[#f5f5f7] hover:underline"
+              className="text-xs sm:text-sm font-mono text-[#1d1d1f] dark:text-[#f5f5f7] hover:underline truncate"
             >
               {emailAddress}
             </a>
@@ -338,7 +338,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenResume }) 
         {/* Left: Contact Form */}
         <div
           ref={formCardRef}
-          className="lg:col-span-7 p-7 sm:p-9 rounded-[28px] bg-white dark:bg-[#161617] border border-black/[0.06] dark:border-white/[0.08] shadow-[0_4px_24px_rgba(0,0,0,0.03)] dark:shadow-[0_12px_40px_rgba(0,0,0,0.5)]"
+          className="lg:col-span-7 min-w-0 p-5 sm:p-9 rounded-[24px] sm:rounded-[28px] bg-white dark:bg-[#161617] border border-black/[0.06] dark:border-white/[0.08] shadow-[0_4px_24px_rgba(0,0,0,0.03)] dark:shadow-[0_12px_40px_rgba(0,0,0,0.5)]"
         >
           <h3 className="text-xl font-semibold tracking-tight text-[#1d1d1f] dark:text-white mb-1 flex items-center gap-2">
             <MessageSquare className="w-5 h-5 text-[#0071e3] dark:text-[#2997ff]" />
@@ -475,7 +475,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenResume }) 
         </div>
 
         {/* Right: Verified Channels */}
-        <div ref={profilesCardRef} className="lg:col-span-5 space-y-3.5">
+        <div ref={profilesCardRef} className="lg:col-span-5 min-w-0 space-y-3.5">
           <span className="text-xs font-medium uppercase tracking-wider text-[#86868b] block mb-2">
             Verified Profiles & Documentation
           </span>

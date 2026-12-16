@@ -61,7 +61,7 @@ export const JourneySection: React.FC = () => {
     <section
       id="experience"
       ref={sectionRef}
-      className="relative py-28 md:py-36 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-black/[0.06] dark:border-white/[0.08]"
+      className="relative py-20 sm:py-28 md:py-36 px-4 sm:px-6 lg:px-8 w-full max-w-7xl mx-auto border-t border-black/[0.06] dark:border-white/[0.08]"
     >
       <SectionHeading
         badge="Credentials & Milestones"

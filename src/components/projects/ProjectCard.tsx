@@ -64,12 +64,12 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
       style={{ perspective: 1000 }}
       data-cursor="VIEW"
       onClick={() => onOpenDetails(project)}
-      className="group relative rounded-[28px] sm:rounded-[32px] p-6 sm:p-9 lg:p-11 transition-all duration-300 cursor-pointer bg-white dark:bg-[#161617] border border-black/[0.06] dark:border-white/[0.08] shadow-[0_4px_24px_rgba(0,0,0,0.03)] dark:shadow-[0_12px_40px_rgba(0,0,0,0.6)] hover:shadow-[0_12px_36px_rgba(0,0,0,0.06)] dark:hover:shadow-[0_16px_50px_rgba(0,0,0,0.8)]"
+      className="group relative rounded-[24px] sm:rounded-[32px] p-5 sm:p-9 lg:p-11 transition-all duration-300 cursor-pointer bg-white dark:bg-[#161617] border border-black/[0.06] dark:border-white/[0.08] shadow-[0_4px_24px_rgba(0,0,0,0.03)] dark:shadow-[0_12px_40px_rgba(0,0,0,0.6)] hover:shadow-[0_12px_36px_rgba(0,0,0,0.06)] dark:hover:shadow-[0_16px_50px_rgba(0,0,0,0.8)] overflow-hidden"
     >
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-12 items-center">
         {/* Left: Project Details & Meta */}
-        <div className="lg:col-span-6 space-y-6">
-          <div className="flex items-center justify-between">
+        <div className="lg:col-span-6 min-w-0 space-y-5 sm:space-y-6">
+          <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="flex items-center gap-3">
               <span className="text-xs font-mono px-2.5 py-1 rounded-md bg-black/[0.04] dark:bg-white/[0.06] text-[#86868b]">
                 {project.number}
@@ -87,9 +87,9 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
           </div>
 
           <div>
-            <h3 className="text-2xl sm:text-3xl md:text-4xl font-semibold font-display tracking-tight text-[#1d1d1f] dark:text-white group-hover:text-[#0071e3] dark:group-hover:text-[#2997ff] transition-colors flex items-center gap-2">
-              <span>{project.title}</span>
-              <ArrowUpRight className="w-5 h-5 text-[#86868b] group-hover:text-[#0071e3] dark:group-hover:text-[#2997ff] transition-colors" />
+            <h3 className="text-xl sm:text-3xl md:text-4xl font-semibold font-display tracking-tight text-[#1d1d1f] dark:text-white group-hover:text-[#0071e3] dark:group-hover:text-[#2997ff] transition-colors flex items-start sm:items-center gap-2 min-w-0">
+              <span className="break-words min-w-0">{project.title}</span>
+              <ArrowUpRight className="w-5 h-5 shrink-0 mt-1 sm:mt-0 text-[#86868b] group-hover:text-[#0071e3] dark:group-hover:text-[#2997ff] transition-colors" />
             </h3>
             <p className="mt-1 text-sm sm:text-base font-normal text-[#0071e3] dark:text-[#2997ff]">
               {project.tagline}
@@ -158,7 +158,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
         {/* Right: High-Fidelity UI Mockup */}
         <div
           ref={mockupContainerRef}
-          className="lg:col-span-6 rounded-2xl overflow-hidden border border-black/[0.06] dark:border-white/[0.08] shadow-sm dark:shadow-[0_10px_30px_rgba(0,0,0,0.5)]"
+          className="lg:col-span-6 min-w-0 w-full rounded-2xl overflow-hidden border border-black/[0.06] dark:border-white/[0.08] shadow-sm dark:shadow-[0_10px_30px_rgba(0,0,0,0.5)]"
         >
           <ProjectMockup project={project} />
         </div>

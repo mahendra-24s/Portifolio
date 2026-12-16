@@ -59,7 +59,7 @@ export const AlgoFolioSection: React.FC = () => {
     <section
       id="algofolio"
       ref={sectionRef}
-      className="relative py-28 md:py-36 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-black/[0.06] dark:border-white/[0.08]"
+      className="relative py-20 sm:py-28 md:py-36 px-4 sm:px-6 lg:px-8 w-full max-w-7xl mx-auto border-t border-black/[0.06] dark:border-white/[0.08]"
     >
       <SectionHeading
         badge="Founder · Production Venture"
@@ -136,7 +136,7 @@ export const AlgoFolioSection: React.FC = () => {
 
         {/* Preview Body */}
         {previewMode === 'live' ? (
-          <div className="relative w-full h-[480px] sm:h-[580px] bg-[#0a0b0f]">
+          <div className="relative w-full h-[380px] sm:h-[580px] bg-[#0a0b0f]">
             {!iframeLoaded && (
               <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 text-center px-6 bg-[#0a0b0f] text-neutral-300 pointer-events-none">
                 <Zap className="w-7 h-7 text-[#2997ff] animate-pulse" />
@@ -224,7 +224,7 @@ export const AlgoFolioSection: React.FC = () => {
               100% Code &amp; Logic Encryption
             </h3>
             <p className="text-sm text-[#86868b] leading-relaxed mb-4">
-              Instead of exposing trading rules in <code className="font-mono text-xs text-[#1d1d1f] dark:text-white">.py</code> or <code className="font-mono text-xs text-[#1d1d1f] dark:text-white">.pyc</code> files, <code className="font-mono text-xs text-[#1d1d1f] dark:text-white">packager/encrypt_strategy.py</code> compiles strategies into encrypted binary payloads (<code className="font-mono text-xs text-[#1d1d1f] dark:text-white">strategy_core.bin / .pyd</code>) with anti-tampering checksums.
+              Instead of exposing trading rules in <code className="font-mono text-xs text-[#1d1d1f] dark:text-white break-all">.py</code> or <code className="font-mono text-xs text-[#1d1d1f] dark:text-white break-all">.pyc</code> files, <code className="font-mono text-xs text-[#1d1d1f] dark:text-white break-all">packager/encrypt_strategy.py</code> compiles strategies into encrypted binary payloads (<code className="font-mono text-xs text-[#1d1d1f] dark:text-white break-all">strategy_core.bin / .pyd</code>) with anti-tampering checksums.
             </p>
           </div>
           <div className="pt-4 border-t border-black/[0.06] dark:border-white/[0.08] space-y-2 text-xs text-[#86868b]">

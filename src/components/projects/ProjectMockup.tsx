@@ -26,12 +26,12 @@ export const ProjectMockup: React.FC<ProjectMockupProps> = ({ project }) => {
     return (
       <div className="w-full h-full min-h-[340px] sm:min-h-[400px] p-4 sm:p-6 bg-gradient-to-br from-[#0c121d] via-[#090e18] to-[#06080d] flex flex-col justify-between select-none font-sans">
         {/* Window Header */}
-        <div className="flex items-center justify-between border-b border-white/10 pb-3 mb-4">
-          <div className="flex items-center gap-2">
-            <span className="w-2.5 h-2.5 rounded-full bg-red-500/80" />
-            <span className="w-2.5 h-2.5 rounded-full bg-yellow-500/80" />
-            <span className="w-2.5 h-2.5 rounded-full bg-emerald-500/80" />
-            <span className="text-[11px] font-mono text-neutral-400 ml-2">testlync.app // diagnostic-engine</span>
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-3 mb-4">
+          <div className="flex items-center gap-2 min-w-0">
+            <span className="w-2.5 h-2.5 shrink-0 rounded-full bg-red-500/80" />
+            <span className="w-2.5 h-2.5 shrink-0 rounded-full bg-yellow-500/80" />
+            <span className="w-2.5 h-2.5 shrink-0 rounded-full bg-emerald-500/80" />
+            <span className="text-[11px] font-mono text-neutral-400 ml-1 truncate">testlync.app // diagnostic-engine</span>
           </div>
           <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-sky-500/20 text-sky-300 border border-sky-500/30">
             FLUTTER · SUPABASE · SQL
@@ -106,7 +106,7 @@ export const ProjectMockup: React.FC<ProjectMockupProps> = ({ project }) => {
           </div>
         </div>
 
-        <div className="mt-4 pt-2.5 border-t border-white/5 flex items-center justify-between text-[11px] font-mono text-neutral-500">
+        <div className="mt-4 pt-2.5 border-t border-white/5 flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono text-neutral-500">
           <span>SUPABASE REALTIME WORKFLOWS // CONNECTED</span>
           <span className="text-emerald-400">LATENCY 28MS</span>
         </div>
@@ -119,10 +119,10 @@ export const ProjectMockup: React.FC<ProjectMockupProps> = ({ project }) => {
     return (
       <div className="w-full h-full min-h-[340px] sm:min-h-[400px] p-4 sm:p-6 bg-gradient-to-br from-[#07151a] via-[#050d12] to-[#030608] flex flex-col justify-between select-none font-sans">
         {/* Window Chrome */}
-        <div className="flex items-center justify-between border-b border-white/10 pb-3 mb-4">
-          <div className="flex items-center gap-2">
-            <span className="w-2.5 h-2.5 rounded-full bg-cyan-400 animate-pulse" />
-            <span className="text-[11px] font-mono text-cyan-400">TESLA-BEV // TENSORRT 11.5 (RTX 5050)</span>
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-3 mb-4">
+          <div className="flex items-center gap-2 min-w-0">
+            <span className="w-2.5 h-2.5 shrink-0 rounded-full bg-cyan-400 animate-pulse" />
+            <span className="text-[11px] font-mono text-cyan-400 truncate">TESLA-BEV // TENSORRT 11.5 (RTX 5050)</span>
           </div>
           <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">
             C++17 · 50.43 FPS · 19.83 MS
@@ -131,13 +131,13 @@ export const ProjectMockup: React.FC<ProjectMockupProps> = ({ project }) => {
 
         <div className="grid grid-cols-1 sm:grid-cols-12 gap-3 flex-1 items-stretch">
           {/* Terminal Telemetry */}
-          <div className="sm:col-span-7 p-4 rounded-xl bg-black/60 border border-white/10 flex flex-col justify-between font-mono">
-            <div>
-              <div className="flex items-center justify-between text-[10px] text-neutral-400 mb-2">
-                <span>./build/bev_perception rfdetr_rtx5050.engine</span>
-                <span className="text-emerald-400">enqueueV3</span>
+          <div className="sm:col-span-7 min-w-0 p-4 rounded-xl bg-black/60 border border-white/10 flex flex-col justify-between font-mono">
+            <div className="min-w-0">
+              <div className="flex flex-wrap items-center justify-between gap-1 text-[10px] text-neutral-400 mb-2">
+                <span className="break-all">./build/bev_perception rfdetr_rtx5050.engine</span>
+                <span className="text-emerald-400 shrink-0">enqueueV3</span>
               </div>
-              <div className="space-y-1 text-[10px] leading-relaxed">
+              <div className="space-y-1 text-[10px] leading-relaxed break-words">
                 <div className="text-cyan-300">[3D HAZARD] Class 2 (97.1%) -&gt; BEV X=19.77m, Y=6.46m</div>
                 <div className="text-neutral-300">[3D HAZARD] Class 0 (89.4%) -&gt; BEV X=10.97m, Y=-5.50m</div>
                 <div className="text-neutral-300">[3D HAZARD] Class 0 (91.1%) -&gt; BEV X=25.44m, Y=-10.35m</div>
@@ -182,7 +182,7 @@ export const ProjectMockup: React.FC<ProjectMockupProps> = ({ project }) => {
           </div>
         </div>
 
-        <div className="mt-4 pt-2.5 border-t border-white/5 flex items-center justify-between text-[11px] font-mono text-neutral-500">
+        <div className="mt-4 pt-2.5 border-t border-white/5 flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono text-neutral-500">
           <span>NUSCENES EXTRINSIC [R|t] + INTRINSIC K</span>
           <span className="text-cyan-400">3D VELOCITY TRACKER ACTIVE</span>
         </div>
@@ -195,10 +195,10 @@ export const ProjectMockup: React.FC<ProjectMockupProps> = ({ project }) => {
     return (
       <div className="w-full h-full min-h-[340px] sm:min-h-[400px] p-4 sm:p-6 bg-gradient-to-br from-[#0c0f1d] via-[#090b14] to-[#05060a] flex flex-col justify-between select-none font-sans">
         {/* Window Chrome */}
-        <div className="flex items-center justify-between border-b border-white/10 pb-3 mb-4">
-          <div className="flex items-center gap-2">
-            <span className="w-2.5 h-2.5 rounded-full bg-indigo-500" />
-            <span className="text-[11px] font-mono text-indigo-400">HAM10000 // EFFICIENTNET-B0 + ATTENTION</span>
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-3 mb-4">
+          <div className="flex items-center gap-2 min-w-0">
+            <span className="w-2.5 h-2.5 shrink-0 rounded-full bg-indigo-500" />
+            <span className="text-[11px] font-mono text-indigo-400 truncate">HAM10000 // EFFICIENTNET-B0 + ATTENTION</span>
           </div>
           <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-indigo-500/20 text-indigo-300 border border-indigo-500/30">
             MATLAB GUI · 89% ACCURACY
@@ -258,7 +258,7 @@ export const ProjectMockup: React.FC<ProjectMockupProps> = ({ project }) => {
           </div>
         </div>
 
-        <div className="mt-4 pt-2.5 border-t border-white/5 flex items-center justify-between text-[11px] font-mono text-neutral-500">
+        <div className="mt-4 pt-2.5 border-t border-white/5 flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono text-neutral-500">
           <span>ACADEMIC RESEARCH PROJECT // PYTHON + MATLAB</span>
           <span className="text-indigo-400">CONFUSION MATRIX VERIFIED</span>
         </div>
@@ -271,10 +271,10 @@ export const ProjectMockup: React.FC<ProjectMockupProps> = ({ project }) => {
     return (
       <div className="w-full h-full min-h-[340px] sm:min-h-[400px] p-4 sm:p-6 bg-gradient-to-br from-[#0c1813] via-[#08120d] to-[#040806] flex flex-col justify-between select-none font-sans">
         {/* Window Chrome */}
-        <div className="flex items-center justify-between border-b border-white/10 pb-3 mb-4">
-          <div className="flex items-center gap-2">
-            <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse" />
-            <span className="text-[11px] font-mono text-emerald-400">NIFTY OPTIONS // GROWW API LIVE ENGINE</span>
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-3 mb-4">
+          <div className="flex items-center gap-2 min-w-0">
+            <span className="w-2.5 h-2.5 shrink-0 rounded-full bg-emerald-500 animate-pulse" />
+            <span className="text-[11px] font-mono text-emerald-400 truncate">NIFTY OPTIONS // GROWW API LIVE ENGINE</span>
           </div>
           <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
             ATR/VIX SL/TSL · TELEGRAM ALERTS
@@ -335,7 +335,7 @@ export const ProjectMockup: React.FC<ProjectMockupProps> = ({ project }) => {
           </div>
         </div>
 
-        <div className="mt-4 pt-2.5 border-t border-white/5 flex items-center justify-between text-[11px] font-mono text-neutral-500">
+        <div className="mt-4 pt-2.5 border-t border-white/5 flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono text-neutral-500">
           <span>PYTHON · PANDAS · PANDAS-TA</span>
           <span className="text-emerald-400">PAPER & LIVE ENGINES</span>
         </div>
@@ -348,10 +348,10 @@ export const ProjectMockup: React.FC<ProjectMockupProps> = ({ project }) => {
     return (
       <div className="w-full h-full min-h-[340px] sm:min-h-[400px] p-4 sm:p-6 bg-gradient-to-br from-[#120b1f] via-[#090611] to-[#040307] flex flex-col justify-between select-none font-sans">
         {/* Window Chrome */}
-        <div className="flex items-center justify-between border-b border-white/10 pb-3 mb-4">
-          <div className="flex items-center gap-2">
-            <span className="w-2.5 h-2.5 rounded-full bg-purple-500 animate-pulse" />
-            <span className="text-[11px] font-mono text-purple-300">M-USE // ANDROID BLUETOOTH HID PROFILE</span>
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-3 mb-4">
+          <div className="flex items-center gap-2 min-w-0">
+            <span className="w-2.5 h-2.5 shrink-0 rounded-full bg-purple-500 animate-pulse" />
+            <span className="text-[11px] font-mono text-purple-300 truncate">M-USE // ANDROID BLUETOOTH HID PROFILE</span>
           </div>
           <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-purple-500/20 text-purple-200 border border-purple-500/30">
             ZERO DRIVERS · 0 PKTS IDLE
@@ -412,7 +412,7 @@ export const ProjectMockup: React.FC<ProjectMockupProps> = ({ project }) => {
           </div>
         </div>
 
-        <div className="mt-4 pt-2.5 border-t border-white/5 flex items-center justify-between text-[11px] font-mono text-neutral-500">
+        <div className="mt-4 pt-2.5 border-t border-white/5 flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono text-neutral-500">
           <span>ANDROID 9.0+ (API 28) // ADAPTIVE LAYOUT</span>
           <span className="text-purple-400">GITHUB ACTIONS APK CI</span>
         </div>
@@ -424,10 +424,10 @@ export const ProjectMockup: React.FC<ProjectMockupProps> = ({ project }) => {
   return (
     <div className="w-full h-full min-h-[340px] sm:min-h-[400px] p-4 sm:p-6 bg-gradient-to-br from-[#181308] via-[#100c05] to-[#070502] flex flex-col justify-between select-none font-sans">
       {/* Window Chrome */}
-      <div className="flex items-center justify-between border-b border-white/10 pb-3 mb-4">
-        <div className="flex items-center gap-2">
-          <span className="w-2.5 h-2.5 rounded-full bg-amber-500" />
-          <span className="text-[11px] font-mono text-amber-400">PARKMYSLOT // SMART PARKING MARKETPLACE</span>
+      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-3 mb-4">
+        <div className="flex items-center gap-2 min-w-0">
+          <span className="w-2.5 h-2.5 shrink-0 rounded-full bg-amber-500" />
+          <span className="text-[11px] font-mono text-amber-400 truncate">PARKMYSLOT // SMART PARKING MARKETPLACE</span>
         </div>
         <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-amber-500/20 text-amber-300 border border-amber-500/30">
           REACT · NODE.JS · POSTGRESQL
@@ -481,7 +481,7 @@ export const ProjectMockup: React.FC<ProjectMockupProps> = ({ project }) => {
         </div>
       </div>
 
-      <div className="mt-4 pt-2.5 border-t border-white/5 flex items-center justify-between text-[11px] font-mono text-neutral-500">
+      <div className="mt-4 pt-2.5 border-t border-white/5 flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono text-neutral-500">
         <span>FULL-STACK REST ARCHITECTURE // REACT 19</span>
         <span className="text-amber-400">JWT AUTHENTICATION SECURED</span>
       </div>

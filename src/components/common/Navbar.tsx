@@ -116,7 +116,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onNavigate, onOpenResume }) => {
             <div className="w-7 h-7 rounded-full bg-[#1d1d1f] dark:bg-white text-white dark:text-[#1d1d1f] flex items-center justify-center font-display font-semibold text-xs tracking-tight transition-transform duration-200 group-hover:scale-105">
               M
             </div>
-            <span className="font-display font-semibold text-xs md:text-sm tracking-tight text-[#1d1d1f] dark:text-[#f5f5f7]">
+            <span className="font-display font-semibold text-xs md:text-sm tracking-tight text-[#1d1d1f] dark:text-[#f5f5f7] whitespace-nowrap">
               Mahendra Bokka
             </span>
           </button>

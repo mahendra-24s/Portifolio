@@ -30,7 +30,7 @@ export const Footer: React.FC<FooterProps> = ({ onBackToTop }) => {
   }, []);
 
   return (
-    <footer className="relative py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-black/[0.06] dark:border-white/[0.08] text-[#86868b] select-none">
+    <footer className="relative py-10 sm:py-12 px-4 sm:px-6 lg:px-8 w-full max-w-7xl mx-auto border-t border-black/[0.06] dark:border-white/[0.08] text-[#86868b] select-none">
       <div className="flex flex-col md:flex-row items-center justify-between gap-6">
         {/* Left: Apple Identity */}
         <div className="flex items-center gap-2 text-center sm:text-left">
