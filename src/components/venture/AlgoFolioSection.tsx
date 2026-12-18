@@ -23,6 +23,7 @@ export const AlgoFolioSection: React.FC = () => {
   const [iframeKey, setIframeKey] = useState<number>(0);
   const [previewMode, setPreviewMode] = useState<'live' | 'architecture'>('live');
   const [iframeLoaded, setIframeLoaded] = useState<boolean>(false);
+  const [iframeInteractive, setIframeInteractive] = useState<boolean>(false);
 
   useEffect(() => {
     const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -151,21 +152,46 @@ export const AlgoFolioSection: React.FC = () => {
               src="https://ivannus.in/"
               title="AlgoFolio — Production Algorithmic Trading Systems (ivannus.in)"
               onLoad={() => setIframeLoaded(true)}
-              className="relative z-10 w-full h-full border-0 bg-white"
+              className={`relative z-10 w-full h-full border-0 bg-white ${
+                iframeInteractive ? 'pointer-events-auto' : 'pointer-events-none'
+              }`}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
             />
-            <div className="absolute bottom-3 right-3 z-20 flex items-center gap-2 px-3 py-1.5 rounded-full bg-black/75 backdrop-blur-md border border-white/10 text-[11px] text-neutral-200">
-              <span>Preview not loading?</span>
-              <a
-                href="https://ivannus.in/"
-                target="_blank"
-                rel="noreferrer"
-                className="text-[#2997ff] font-medium hover:underline inline-flex items-center gap-1"
+            {!iframeInteractive && (
+              <button
+                type="button"
+                onClick={() => setIframeInteractive(true)}
+                className="absolute inset-0 z-20 flex items-end justify-start p-3 sm:p-4 bg-transparent cursor-pointer group"
+                aria-label="Enable interaction with AlgoFolio live preview"
               >
-                Open in new tab
-                <ExternalLink className="w-3 h-3" />
-              </a>
+                <span className="px-3.5 py-1.5 rounded-full bg-black/75 group-hover:bg-black/90 backdrop-blur-md border border-white/15 text-[11px] font-medium text-white transition-colors">
+                  Click to interact with live preview (scroll-safe)
+                </span>
+              </button>
+            )}
+            <div className="absolute bottom-3 right-3 z-30 flex items-center gap-2">
+              {iframeInteractive && (
+                <button
+                  type="button"
+                  onClick={() => setIframeInteractive(false)}
+                  className="px-3 py-1.5 rounded-full bg-black/80 hover:bg-black backdrop-blur-md border border-white/15 text-[11px] font-medium text-white transition-colors"
+                >
+                  Lock preview (resume page scroll)
+                </button>
+              )}
+              <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-black/75 backdrop-blur-md border border-white/10 text-[11px] text-neutral-200">
+                <span className="hidden sm:inline">Preview not loading?</span>
+                <a
+                  href="https://ivannus.in/"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="text-[#2997ff] font-medium hover:underline inline-flex items-center gap-1"
+                >
+                  Open in new tab
+                  <ExternalLink className="w-3 h-3" />
+                </a>
+              </div>
             </div>
           </div>
         ) : (

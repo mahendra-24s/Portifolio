@@ -25,21 +25,18 @@ export const ProjectsSection: React.FC = () => {
         gsap.fromTo(
           card,
           {
-            scale: 0.95,
-            opacity: 0.8,
-            y: 30,
+            opacity: 0,
+            y: 28,
           },
           {
-            scale: 1,
             opacity: 1,
             y: 0,
-            duration: 0.7,
+            duration: 0.65,
             ease: 'power3.out',
             scrollTrigger: {
               trigger: card,
-              start: 'top 85%',
-              end: 'top 45%',
-              scrub: 0.4,
+              start: 'top 86%',
+              toggleActions: 'play none none none',
             },
           }
         );

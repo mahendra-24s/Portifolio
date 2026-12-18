@@ -16,13 +16,13 @@ export function useSmoothScroll() {
     }
 
     const lenis = new Lenis({
-      duration: 1.2,
-      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+      lerp: 0.09,
       orientation: 'vertical',
       gestureOrientation: 'vertical',
       smoothWheel: true,
       wheelMultiplier: 1,
-      touchMultiplier: 1.5,
+      syncTouch: false,
+      autoRaf: false,
       infinite: false,
     });
 
@@ -54,15 +54,19 @@ export function useSmoothScroll() {
     gsap.ticker.add(updateTicker);
     gsap.ticker.lagSmoothing(0);
 
-    // Refresh ScrollTrigger when images load or layout shifts
-    const handleResize = () => {
+    // Refresh ScrollTrigger when images/fonts finish loading or viewport resizes
+    const handleRefresh = () => {
+      lenis.resize();
       ScrollTrigger.refresh();
     };
-    window.addEventListener('resize', handleResize);
+    window.addEventListener('resize', handleRefresh);
+    window.addEventListener('load', handleRefresh);
+    document.fonts?.ready?.then(handleRefresh);
 
     return () => {
       bodyObserver.disconnect();
-      window.removeEventListener('resize', handleResize);
+      window.removeEventListener('resize', handleRefresh);
+      window.removeEventListener('load', handleRefresh);
       gsap.ticker.remove(updateTicker);
       lenis.destroy();
       lenisRef.current = null;
@@ -71,7 +75,7 @@ export function useSmoothScroll() {
 
   const scrollTo = (target: string | number | HTMLElement, offset: number = 0) => {
     if (lenisRef.current) {
-      lenisRef.current.scrollTo(target, { offset, duration: 1.4 });
+      lenisRef.current.scrollTo(target, { offset, duration: 1.1 });
     } else {
       if (typeof target === 'string') {
         const el = document.querySelector(target);
